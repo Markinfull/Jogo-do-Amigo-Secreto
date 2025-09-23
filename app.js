@@ -58,3 +58,5 @@ function sortearAmigo() {
     const resultado = document.getElementById("resultado");
     resultado.innerHTML = `<li>🎉 Seu amigo secreto é: <strong>${sorteado}</strong></li>`;
 }
+
+

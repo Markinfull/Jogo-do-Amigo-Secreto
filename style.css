@@ -1,10 +1,10 @@
 :root {
-    --color-primary: #4B69FD;
-    --color-secondary: #FFF9EB;
-    --color-tertiary: #C4C4C4;
-    --color-button: #fe652b;
-    --color-button-hover: #e55720;
-    --color-text: #444444;
+    --color-primary: #F78536;
+    --color-secondary: #2B4450;
+    --color-tertiary: #DFEBED;
+    --color-button: #2B4450;
+    --color-button-hover: #497285;
+    --color-text: #497285;
     --color-white: #FFFFFF;
 }
 
