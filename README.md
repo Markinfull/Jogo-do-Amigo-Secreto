@@ -1,3 +1,5 @@
+Deploy no Vercel: https://jogo-do-amigo-secreto-markin.vercel.app
+
 <img width="1861" height="893" alt="image" src="https://github.com/user-attachments/assets/90c41017-f7aa-4b17-bc36-3680e297ae0d" />
 
 Esse é meu projeto do Amigo Secreto, um desafio do curso da Alura, o projeto se baseia na brincadeira do Amigo Secreto, onde vai existir um sorteador para ver quais amigos secretos cada pessoa vai sortear.
